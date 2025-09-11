@@ -20,12 +20,12 @@ urlpatterns = [
     path("token/verify/", TokenVerifyView.as_view(),
          name="token_verify"),
 
-    path("users/register/", UserRegisterView.as_view(),
+    path("register/", UserRegisterView.as_view(),
          name="user_register"),
-    path("users/me/", CurrentUserView.as_view(),
+    path("me/", CurrentUserView.as_view(),
          name="user_me"),
-    path("users/", UserListView.as_view(),
+    path("", UserListView.as_view(),
          name="user_list"),
-    path("users/<int:pk>/", UserDetailView.as_view(),
+    path("<int:pk>/", UserDetailView.as_view(),
          name="user_detail"),
 ]
