@@ -14,5 +14,6 @@ pytest==8.4.2
 pytest-django==4.11.1
 python-dotenv==1.1.1
 rest-framework-simplejwt==0.0.2
+ruff==0.13.0
 sqlparse==0.5.3
 tzdata==2025.2
