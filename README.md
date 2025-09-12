@@ -139,6 +139,36 @@ http://127.0.0.1:8000/.
 API доступно по адресу http://127.0.0.1:8000/api/ (уточните префикс).
 
 
+## 🐳 Запуск в Docker
+
+1. Загрузить файлы docker-compose.yml, Dockerfile, перекачать файлы .env.example, ERP_MVP/settings.py (обновлены).
+2. Выполнить команду для создания контейнера:
+   ```bash
+   docker compose build
+   ```
+3. Выполнить команду для применения миграций:
+    ```bash
+   docker compose run web python manage.py migrate
+   ```
+4. Выполнить команду для создания суперпользователя:
+    ```bash
+   docker compose run web python manage.py createsuperuser
+   ```
+   (указано для примера):
+   
+   email: admin@list.ru   
+   password: 1234
+
+6. Перезапустить контейнер - остановить, а после выполнить команду:
+     ```bash
+   docker compose up
+   ```
+7. Перейти по адресу:
+   ```bash
+   http://localhost:8000/
+   ```
+
+   
 ## 📁 Структура проекта
 ```
 ERP_MVP/
