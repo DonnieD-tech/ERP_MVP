@@ -48,7 +48,7 @@
       </div>
     {% endif %}
 
-    {% if request.user.role not in "admin_team manager" %}
+    {% if request.user.role not in "admin_team manager" and not profile_user.is_superuser %}
         <hr>
         <h2>🏆 Оценки</h2>
         <p>
