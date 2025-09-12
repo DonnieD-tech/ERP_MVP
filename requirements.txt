@@ -1,5 +1,6 @@
 asgiref==3.9.1
 colorama==0.4.6
+coverage==7.10.6
 Django==5.2.6
 djangorestframework==3.16.1
 djangorestframework_simplejwt==5.5.1
@@ -11,6 +12,7 @@ psycopg2-binary==2.9.10
 Pygments==2.19.2
 PyJWT==2.10.1
 pytest==8.4.2
+pytest-cov==7.0.0
 pytest-django==4.11.1
 python-dotenv==1.1.1
 rest-framework-simplejwt==0.0.2
